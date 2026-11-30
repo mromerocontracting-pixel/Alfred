@@ -6,6 +6,7 @@ At the start of every session, read `Estimator Setup/HVHZ_Estimator_Handoff_Prom
 
 - `Estimator Setup/HVHZ_Estimator_Handoff_Prompt.md`: role, presets, waste rules, output format, guardrails, and open items.
 - `Estimator Setup/Blueprint_Reading_Checklist.md`: where to find each input on a plan set, scale checks, geometry math, and cross-checks. Run it before any takeoff that starts from blueprints. (Draft; items marked [CONFIRM] are unresolved.)
+- `templates/Master_Takeoff_Template.xlsx` + `Estimator Setup/Master_Takeoff_Template.md`: the one takeoff/material-cost template for every job. Use it for all new takeoffs.
 - `reference/`: recent proposals, the Solano Prado takeoff structure, and an index of plan sets in Drive.
 - `Estimator Setup/HVHZ_Takeoff_Preset_Library.md`: the full preset library with manufacturer sources. **Not yet in this repo.** Ask for it before relying on details that only it contains.
 

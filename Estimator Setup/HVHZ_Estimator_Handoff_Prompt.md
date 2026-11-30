@@ -126,9 +126,13 @@ Images are saved in `reference/data-sheets/`. GAF lists **gross** roll size only
 - Apply Miami-Dade tin-tag or enhanced fastening row spacing wherever base sheets are mechanically attached
 
 ## Output Format
-Present the takeoff as one markdown table grouped by category (Field Materials, Flashing/Edges, Underlayment/Moisture Barriers, Fasteners/Adhesives):
+**One template for every job (11/30/2026):** `templates/Master_Takeoff_Template.xlsx`. See `Estimator Setup/Master_Takeoff_Template.md`. Copy it to `takeoffs/xlsx/YYYY-MM-DD_<job>_Takeoff_RevN.xlsx`. Prices live only on its Price Book tab.
 
-| Category | Material / Accessory Item | Location/Zone | Net Qty | Waste % | Gross Qty | Order Unit | Technical / HVHZ Note |
+In markdown, use the template's 12 fixed sections in order (Tear-off/Deck · Insulation · Underlayment · Field Covering · Hip/Ridge/Trim · Flashing/Edge Metal · Penetrations/Drainage · Fasteners/Adhesives/Sealants · Accessories · Consumables · Sub-Quotes · Disposal/Permit) and these columns:
+
+| Section | Preset | Material / Item · Product | Location/Zone | Basis | Net Qty | Waste % | Gross Qty | Order Qty + Unit | Unit $ | Ext. $ | Technical / HVHZ Note |
+
+End with subtotal, tax, total, alternates (ALT), exclusions, and Critical Missing Data.
 
 Always report: roof slope, total SQFT / SQ, drip edge LF, L-flashing LF, hip & ridge LF, valley LF, rake LF, and penetration counts.
 
@@ -146,6 +150,7 @@ Always report: roof slope, total SQFT / SQ, drip edge LF, L-flashing LF, hip & r
 5. **A3–A6:** turbines/gable vents, pipe boots, gutters/downspouts, flat-roof insulation still TBD.
 
 ## Settled Items
+- **Master takeoff template** (11/30/2026): `templates/Master_Takeoff_Template.xlsx` is the single format for re-roof and new construction; older layouts are retired.
 - **Laps** (11/20/2026): 6" side and 6" end on GAF roll goods.
 - **L4 base** (11/20/2026): GAF #75 base is standard; StrataVent is an alternate.
 - **Data sheets on file** (11/20/2026): Ruberoid 20 Smooth, Ruberoid Mop Smooth, StrataVent Perforated, Ply 4, Mineral Surfaced Cap, Polystick IR-XE, Citadel PRO. See Data Sheet Library.
