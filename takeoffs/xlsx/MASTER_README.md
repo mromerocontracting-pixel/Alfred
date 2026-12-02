@@ -37,5 +37,5 @@ This keeps your Price Book, Assemblies, Price Log and Job History. **Don't use `
 - Prices Marc gave on jobs (9795 SW 170th St).
 
 ## Check
-- **9795 SW 170th St:** at the old prices the master matched Rev 0 exactly ($5,813.22). Rev 1 (`2026-11-20_9795_SW_170th_St_BUR_Takeoff_Rev1.xlsx`) is built from the master at the 11/17/26 shop prices: $5,845.00 material / $6,920.00 grand total.
+- **9795 SW 170th St:** at the old prices the master matched Rev 0 exactly ($5,813.22). Rev 1 (`2026-11-20_9795_SW_170th_St_BUR_Takeoff_Rev1.xlsx`) is built from the master at the 11/17/26 shop prices: $5,880.58 material / $6,955.58 grand total.
 - **769 NE 74th St** measurements: 7 TPO rolls, 11 pails #1121, 9 boxes anchors, the same as Rev 2.

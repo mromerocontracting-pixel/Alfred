@@ -5,8 +5,8 @@
 
 ## Rev 1 (11/24/2026): shop price list 11/17/26
 - Primer Tropical 410: $45.00 (was $43.48). GAF cap sheet: $60.95 (was $59.90). Granules: $21.40 (was $19.80).
-- Ring shank nails 1-1/4": $33.25 per box. Box count needed (nails per box not on the list).
-- **Rev 1 totals: material $5,462.62 + tax $382.38 = $5,845.00. Job costs $1,075.00. Grand total $6,920.00.**
+- Ring shank coil nails 1-1/4" x 0.120", Miami-Dade approved (Grip-Rite #GRCR3DADE, 7,200/box): 601 nails = **1 box @ $33.25**.
+- **Rev 1 totals: material $5,495.87 + tax $384.71 = $5,880.58. Job costs $1,075.00. Grand total $6,955.58.**
 - Still unpriced: Tapcons, pitch pan filler, permit fee.
 
 ## Measurements (Marc's roof sketch, 11/20/2026)
