@@ -17,6 +17,8 @@ The building at 625 Michigan Ave is a [two]-story apartment building [property n
 
 The existing roof is an asphalt built-up / modified bitumen roof that has been coated white several times. A core cut on site shows the coating over multiple asphalt layers down to the wood deck. The roof is actively leaking: tarps and buckets are in place, and dark wet areas and ponding stains show along the parapets at the scuppers. The coating has reached the end of its service life and further coating will not stop the leaks. This proposal covers removing the existing roof down to the wood deck and installing a new GAF hot-mopped three-ply modified bitumen roof, with new parapet flashings, scuppers, and roof-edge metal.
 
+**Drainage:** Section A (front, on Michigan Ave) is structurally sloped to the scuppers; new ½" per ft tapered crickets divert water into each scupper so it no longer ponds along the wall. Section B (rear) receives a new ¼" per ft tapered insulation system with a center high line that sheds water to the open eaves. See **Exhibit 1, Proposed Roof Drainage Plan** (`proposals/exhibits/2026-12-02_625_Michigan_Ave_Drainage_Plan.pdf`).
+
 **System (preset L4):** GAF #75 base sheet, mechanically fastened to the plywood deck per the NOA fastening schedule; GAF Ruberoid 20 Smooth ply sheet set in hot Type III asphalt; GAFGLAS Mineral Surfaced Cap set in hot Type III asphalt. Miami-Dade approved; NOA number recorded in the permit package.
 
 ## Scope of Work
@@ -90,6 +92,9 @@ Questions: Marc Romero · marc@mromerosroofing.com · (305) 755-2659
 - [ ] Client name and contact; confirm ZIP
 - [ ] Scope type: full re-roof, re-cover, repair (R-IDs), or flat roof
 - [x] Roof system: L4 — GAF #75 base (mech. fastened to plywood) + Ruberoid 20 Smooth + GAFGLAS Mineral Surfaced Cap, hot mop Type III (Marc, 12/02/2026)
+- [ ] Tapered system over the wood deck (Section B) and crickets (Section A): name the insulation, fastening, and cover board, and confirm how the #75 base attaches over insulation instead of plywood (assembly must match one Miami-Dade NOA). Get a supplier taper layout and quote (as Gulfeagle did for 9730 E Indigo)
+- [ ] S-3 sits on Section A's south wall and appears to drain onto Section B. Confirm, and decide whether to reroute it or protect the landing area
+- [ ] Section B outline in Exhibit 1 is traced from the field sketch; traced area 1,785 SF matches Marc's number, but no dimensions were taken
 - [ ] Cap roll size: 1 SQ (#3403, nets 0.89 SQ) or 1.25 SQ (#3404, nets 1.11 SQ)
 - [ ] GAF #75 base data sheet still not on file (handoff Open Item 1); roll size and net coverage needed for the roll count
 - [ ] Confirm the base sheet is nailed (tin caps), not mopped — assumed because the deck is plywood
