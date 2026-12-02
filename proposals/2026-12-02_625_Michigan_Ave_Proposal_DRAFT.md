@@ -37,9 +37,9 @@ The existing roof is an asphalt built-up / modified bitumen roof that has been c
 ## Investment
 | Description | Qty | Unit Price | Total |
 |---|---|---|---|
-| GAF 3-ply hot-mopped mod-bit system (#75 base, Ruberoid 20 Smooth ply, Mineral Surfaced Cap) | [ ] SQ | $[ ]/SQ | $[ ] |
-| Parapet base flashing (ply + cap over cant) | [ ] LF | $[ ]/LF | $[ ] |
-| Scupper sleeves, remove and replace | [ ] EA | $[ ]/EA | $[ ] |
+| GAF 3-ply hot-mopped mod-bit system (#75 base, Ruberoid 20 Smooth ply, Mineral Surfaced Cap), Sections A and B | 35.90 SQ | $[ ]/SQ | $[ ] |
+| Parapet base flashing (ply + cap over cant), Section A | 184 LF | $[ ]/LF | $[ ] |
+| Scupper sleeves, remove and replace | [2] EA | $[ ]/EA | $[ ] |
 | Rear roof-to-wall flashing at the front section | [ ] LF | $[ ]/LF | $[ ] |
 | Drip edge at the rear eave | [ ] LF | $[ ]/LF | $[ ] |
 | Pipe vent and exhaust vent re-flash | [ ] EA | $[ ]/EA | $[ ] |
@@ -49,7 +49,7 @@ The existing roof is an asphalt built-up / modified bitumen roof that has been c
 
 **Options (add):**
 - New metal coping on the parapet caps, with base flashing carried up and over the parapet: [ ] LF @ $[ ]/LF = $[ ]
-- Tapered crickets at the scuppers: [ ] EA @ $[ ]/EA = $[ ]
+- Tapered crickets at the scuppers: [2] EA @ $[ ]/EA = $[ ]
 - Replace rusted conductor heads and downspouts: [ ] EA @ $[ ]/EA = $[ ]
 - Rear eave soffit and fascia repair or replacement (Scope #2 / R12): [ ] LF @ $[ ]/LF = $[ ]
 
@@ -57,7 +57,7 @@ The existing roof is an asphalt built-up / modified bitumen roof that has been c
 - Plywood replacement: $[ ] per 4'×8' sheet
 - Fascia / rafter tail replacement: $[ ] per LF
 
-*Pricing is based on [ ] SF measured from [plans sheet / EagleView / field measurement]. Final quantities will be field-verified before material order.*
+*Pricing is based on 3,590 SF (Section A 1,805 SF + Section B 1,785 SF) and 184 LF of 3' parapet, from field measurements taken December 2, 2026. Final quantities will be field-verified before material order.*
 
 ## Exclusions
 1. Structural repair or engineering beyond the deck and fascia unit prices above (documented with photos and priced by change order).
@@ -115,7 +115,7 @@ Questions: Marc Romero · marc@mromerosroofing.com · (305) 755-2659
 - **Access and safety:** the rear alley is the only practical staging spot (no-parking/tow-away signs; dumpster pad). Overhead power and service lines run right along the rear eave (IMG_5690). Plan the kettle, hoist, and ladder positions away from the lines; FPL may need to sleeve them.
 - **Historic district:** the front façade is 1930s–40s Art Deco style (stucco speed lines). Very likely in a Miami Beach historic district (Flamingo Park?) — confirm before permitting. The roof is hidden behind the parapets, so impact should be minor, but the permit may still route through Historic Preservation.
 - These photos do not give dimensions. Roof area, parapet LF, and edge LF still need measurements.
-- [ ] Takeoff run and saved under `takeoffs/` before pricing
+- [x] Takeoff Rev 0 (provisional): `takeoffs/2026-12-02_625_Michigan_Ave_ModBit_Takeoff.md`. Field sketch saved in `takeoffs/sketches/`
 
 ### Critical Missing Data for Miami-Dade Permitting
 - [ ] Roof pitch (each roof area)
