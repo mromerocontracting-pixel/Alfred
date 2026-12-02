@@ -6,7 +6,7 @@
 **M. ROMERO'S ROOFING & INSPECTIONS INC.**
 Family Owned & Operated Since 1976 | Licensed General Contractor & Roofing Contractor (CCC044016) | Miami-Dade & Broward HVHZ
 
-**PROPOSAL:** [Scope title, e.g. Re-Roof / Roof Repair / Flat Roof Replacement]
+**PROPOSAL:** GAF Modified Bitumen Roof System (Hot-Mopped, 3-Ply) over Plywood Deck
 - **Date:** December 2, 2026
 - **Prepared For:** [Owner / GC / Property manager name]
 - **Project:** 625 Michigan Ave, Miami Beach, FL [33139 — confirm]
@@ -15,23 +15,25 @@ Family Owned & Operated Since 1976 | Licensed General Contractor & Roofing Contr
 ## Project Overview
 [Building type, number of stories, roof areas covered, existing roof system and its condition, and what this proposal covers.]
 
-**System:** [Preset IDs, e.g. C2 + T2, S1 + U-S1, F3/L5, L4 — with product names]
+**System (preset L4):** GAF #75 base sheet, mechanically fastened to the plywood deck per the NOA fastening schedule; GAF Ruberoid 20 Smooth ply sheet set in hot Type III asphalt; GAFGLAS Mineral Surfaced Cap set in hot Type III asphalt. Miami-Dade approved; NOA number recorded in the permit package.
 
 ## Scope of Work
 1. Mobilize the crew and stage materials. Protect landscaping, walls, windows, rooftop equipment, and adjacent finished surfaces for the duration of the work.
 2. [Tear-off: remove existing (system) down to the deck, (number) layers.]
 3. [Inspect the deck; re-nail / replace deteriorated decking per the HVHZ schedule (wood replacement priced per sheet / LF below).]
-4. [Underlayment / base assembly.]
-5. [Field covering / membrane.]
-6. [Flashings: drip edge, L-flashing, valleys, wall/counter flashing, penetrations.]
-7. [Ventilation and accessories.]
-8. Magnetic-sweep the property, haul away all debris, and leave the work area broom-clean.
-9. Final walkthrough with the Owner. Provide product data sheets, NOA copies, and the workmanship warranty letter at close-out.
+4. Install the GAF #75 base sheet over the plywood deck, mechanically fastened with tin caps and ring-shank nails at the HVHZ row and field spacing required by the Miami-Dade NOA for this roof's design pressures. No hot asphalt is applied directly to the wood deck.
+5. Install the GAF Ruberoid 20 Smooth ply sheet, fully set in hot Type III asphalt, with 6" side laps and 6" end laps, staggered from the base sheet laps.
+6. Install the GAFGLAS Mineral Surfaced Cap sheet, fully set in hot Type III asphalt, with laps per GAF, staggered from the ply laps.
+7. Flash all walls, curbs, and parapets with base flashing (ply + mineral surfaced cap) turned up [8"] and terminated [under counter-flashing / with termination bar and sealant].
+8. Install new [gauge / metal] 3" × 3" drip edge at all roof edges, set in mastic and stripped in, fastened per the NOA.
+9. Re-flash all penetrations: [pipes, vents, drains, scuppers, mechanical curbs].
+10. Magnetic-sweep the property, haul away all debris, and leave the work area broom-clean.
+11. Final walkthrough with the Owner. Provide product data sheets, NOA copies, and the workmanship warranty letter at close-out.
 
 ## Investment
 | Description | Qty | Unit Price | Total |
 |---|---|---|---|
-| [Main roofing system] | [ ] SQ | $[ ]/SQ | $[ ] |
+| GAF 3-ply hot-mopped mod-bit system (#75 base, Ruberoid 20 Smooth ply, Mineral Surfaced Cap) | [ ] SQ | $[ ]/SQ | $[ ] |
 | [Flashings / edge metal] | [ ] LF | $[ ]/LF | $[ ] |
 | [Penetrations / accessories] | [ ] EA | $[ ]/EA | $[ ] |
 | Permit and NOA package | 1 | $[ ] | $[ ] |
@@ -71,7 +73,10 @@ Questions: Marc Romero · marc@mromerosroofing.com · (305) 755-2659
 ## Internal checklist (delete before sending)
 - [ ] Client name and contact; confirm ZIP
 - [ ] Scope type: full re-roof, re-cover, repair (R-IDs), or flat roof
-- [ ] Roof system and preset IDs (covering + underlayment/assembly)
+- [x] Roof system: L4 — GAF #75 base (mech. fastened to plywood) + Ruberoid 20 Smooth + GAFGLAS Mineral Surfaced Cap, hot mop Type III (Marc, 12/02/2026)
+- [ ] Cap roll size: 1 SQ (#3403, nets 0.89 SQ) or 1.25 SQ (#3404, nets 1.11 SQ)
+- [ ] GAF #75 base data sheet still not on file (handoff Open Item 1); roll size and net coverage needed for the roll count
+- [ ] Confirm the base sheet is nailed (tin caps), not mopped — assumed because the deck is plywood
 - [ ] Measurement source: plans, EagleView/Hover, or field measurements
 - [ ] Existing roof system and number of layers to remove
 - [ ] Takeoff run and saved under `takeoffs/` before pricing
@@ -81,6 +86,6 @@ Questions: Marc Romero · marc@mromerosroofing.com · (305) 755-2659
 - [ ] Mean roof height
 - [ ] Risk Category and Exposure Category (Miami Beach waterfront sites are often Exposure D — confirm)
 - [ ] Zone 1 / 2 / 3 design pressures
-- [ ] Deck type and condition (wood plank, plywood, concrete, lightweight concrete)
+- [x] Deck type: plywood (Marc, 12/02/2026). Still need: thickness and condition, re-nailing needed?
 - [ ] NOA numbers and expiry dates for each product (from the permit runner)
 - [ ] Miami Beach historic district status (South Beach addresses may need Historic Preservation review for visible roof materials/colors — confirm)
