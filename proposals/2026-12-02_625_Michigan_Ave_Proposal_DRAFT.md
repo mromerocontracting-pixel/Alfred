@@ -13,7 +13,7 @@ Family Owned & Operated Since 1976 | Licensed General Contractor & Roofing Contr
 - **Prepared By:** Marc Romero, M. Romero's Roofing & Inspections Inc.
 
 ## Project Overview
-The building at 625 Michigan Ave is a [two]-story apartment building [property name: "Ariel Apartments" per the street sign — confirm] with a low-slope roof over a wood deck. The main roof is enclosed by concrete/stucco parapet walls on [all four] sides and drains through scuppers in the parapet to exterior conductor heads and downspouts. A [lower / adjoining] roof section has an open roof edge with a painted wood fascia instead of a parapet.
+The building at 625 Michigan Ave is a [two]-story apartment building [property name: "Ariel Apartments" per the street sign — confirm] with a low-slope roof over a wood deck. The main roof is enclosed by concrete/stucco parapet walls on [all four] sides and drains through scuppers in the parapet to exterior conductor heads and downspouts. The rear section, toward the alley, has no parapet. Its roof runs out to an open overhanging eave with a painted fascia and soffit, and it butts into the wall of the front parapeted section.
 
 The existing roof is an asphalt built-up / modified bitumen roof that has been coated white several times. A core cut on site shows the coating over multiple asphalt layers down to the wood deck. The roof is actively leaking: tarps and buckets are in place, and dark wet areas and ponding stains show along the parapets at the scuppers. The coating has reached the end of its service life and further coating will not stop the leaks. This proposal covers removing the existing roof down to the wood deck and installing a new GAF hot-mopped three-ply modified bitumen roof, with new parapet flashings, scuppers, and roof-edge metal.
 
@@ -27,11 +27,12 @@ The existing roof is an asphalt built-up / modified bitumen roof that has been c
 5. Install the GAF Ruberoid 20 Smooth ply sheet, fully set in hot Type III asphalt, with 6" side laps and 6" end laps, staggered from the base sheet laps.
 6. Install the GAFGLAS Mineral Surfaced Cap sheet, fully set in hot Type III asphalt, with laps per GAF, staggered from the ply laps.
 7. Flash the parapet walls with a new base flashing (ply + mineral surfaced cap) set in hot asphalt over a cant strip, [turned up 8" min. and terminated with termination bar and sealant / carried up the full parapet and over the top under new metal coping — see option]. Flash the roof curb/hatch the same way.
-8. Remove and replace the parapet scuppers with new [gauge / metal] scupper sleeves flashed into the new roof, so water drains freely to the exterior conductor heads. [Add tapered crickets at each scupper to stop the ponding along the parapets — see option.]
-9. At the open roof edge (lower section), install new [gauge / metal] 3" × 3" drip edge, set in mastic and stripped in, fastened per the NOA. Damaged fascia replaced at the unit price below.
-10. Re-flash all penetrations with new lead/metal flashings: [ ] plumbing vent pipes and [ ] exhaust vents (field count).
-11. Magnetic-sweep the property, haul away all debris, and leave the work area broom-clean.
-12. Final walkthrough with the Owner. Provide product data sheets, NOA copies, and the workmanship warranty letter at close-out.
+8. At the rear roof, where it meets the wall of the front section, install a new wall base flashing (ply + cap over cant), terminated with termination bar and sealant. Seal or flash the pipe and conduit penetrations through that wall.
+9. Remove and replace the parapet scuppers with new [gauge / metal] scupper sleeves flashed into the new roof, so water drains freely to the exterior conductor heads. [Add tapered crickets at each scupper to stop the ponding along the parapets — see option.]
+10. At the open eave of the rear section, install new [gauge / metal] 3" × 3" drip edge, set in mastic and stripped in, fastened per the NOA. Damaged fascia replaced at the unit price below.
+11. Re-flash all penetrations with new lead/metal flashings: [ ] plumbing vent pipes and [ ] exhaust vents (field count), and the roof curb/hatch on the rear section.
+12. Magnetic-sweep the property, haul away all debris, and leave the work area broom-clean.
+13. Final walkthrough with the Owner. Provide product data sheets, NOA copies, and the workmanship warranty letter at close-out.
 
 ## Investment
 | Description | Qty | Unit Price | Total |
@@ -39,7 +40,8 @@ The existing roof is an asphalt built-up / modified bitumen roof that has been c
 | GAF 3-ply hot-mopped mod-bit system (#75 base, Ruberoid 20 Smooth ply, Mineral Surfaced Cap) | [ ] SQ | $[ ]/SQ | $[ ] |
 | Parapet base flashing (ply + cap over cant) | [ ] LF | $[ ]/LF | $[ ] |
 | Scupper sleeves, remove and replace | [ ] EA | $[ ]/EA | $[ ] |
-| Drip edge at open roof edge | [ ] LF | $[ ]/LF | $[ ] |
+| Rear roof-to-wall flashing at the front section | [ ] LF | $[ ]/LF | $[ ] |
+| Drip edge at the rear eave | [ ] LF | $[ ]/LF | $[ ] |
 | Pipe vent and exhaust vent re-flash | [ ] EA | $[ ]/EA | $[ ] |
 | Permit and NOA package | 1 | $[ ] | $[ ] |
 | Mobilization, protection, cleanup & close-out | 1 | Included | Included |
@@ -49,6 +51,7 @@ The existing roof is an asphalt built-up / modified bitumen roof that has been c
 - New metal coping on the parapet caps, with base flashing carried up and over the parapet: [ ] LF @ $[ ]/LF = $[ ]
 - Tapered crickets at the scuppers: [ ] EA @ $[ ]/EA = $[ ]
 - Replace rusted conductor heads and downspouts: [ ] EA @ $[ ]/EA = $[ ]
+- Rear eave soffit and fascia repair or replacement (Scope #2 / R12): [ ] LF @ $[ ]/LF = $[ ]
 
 **Unit prices for concealed conditions (only if found and authorized):**
 - Plywood replacement: $[ ] per 4'×8' sheet
@@ -61,8 +64,11 @@ The existing roof is an asphalt built-up / modified bitumen roof that has been c
 2. Stucco, paint, and interior finish repair, except where this scope disturbs them.
 3. Relocation or reconnection of mechanical, electrical, plumbing, solar, or satellite equipment, unless listed.
 4. Gutters and downspouts, unless listed.
-5. Engineer letters or additional forms the municipality requires beyond the standard roofing permit.
-6. Areas other than those described above.
+5. Soffit and fascia repair at the rear eave beyond the drip edge tie-in, unless the option is accepted.
+6. Utility coordination: any de-energizing, sleeving, or relocation of the overhead power lines along the alley by FPL.
+7. Engineer letters or additional forms the municipality requires beyond the standard roofing permit.
+8. Areas other than those described above.
+9. Roofs of the adjacent buildings.
 
 ## Terms
 1. Payment: [50]% deposit on acceptance; [balance on completion / progress schedule].
@@ -98,6 +104,16 @@ Questions: Marc Romero · marc@mromerosroofing.com · (305) 755-2659
 - Penetrations visible: roughly 6–8 plumbing vent pipes and 2 metal exhaust caps; 1 raised curb/box on the lower section (IMG_5683) — hatch, skylight, or abandoned curb? Field count all.
 - Lower/adjoining section (IMG_5683–5684): open edge with red-painted wood fascia; fascia looks cracked/split at the corner → wood replacement likely.
 - Access/staging: street front on Michigan Ave with parked cars and scooters; sidewalk and hedge below — plan dumpster/hoist location and pedestrian protection.
+
+### Second photo batch (IMG_5685–5692, 12/02/2026)
+- Building: two-story apartment building ("625" on the rear wall, IMG_5690). Two roof sections: the **front block** on Michigan Ave with parapets (IMG_5692 street façade), and the **rear section** toward the alley with an open overhanging eave (IMG_5689–5690).
+- Rear roof (IMG_5688): raised curb or box (hatch, old skylight, or abandoned curb?), 2+ pipe vents, ponding stains, tarps (IMG_5687). It butts into the wall of the front block → roof-to-wall flashing LF needed.
+- That wall (IMG_5688) has ~6–8 small pipe stubs and a conduit strap through it near the roof line. **Check whether these are scupper drains from the front roof emptying onto the rear roof.** If so, they need new sleeves and the rear roof needs splash protection there.
+- Front façade (IMG_5692): 3 round openings near the top of the parapet, likely scuppers or vents. Confirm.
+- Rear eave (IMG_5689–5690): coral-painted fascia; the soffit underside looks dark/open along the run → soffit/fascia damage. Added as an option and an exclusion.
+- The neighboring building's gray mod-bit roof with red edge metal (IMG_5685) is **not** part of this job; the rear section runs next to it.
+- **Access and safety:** the rear alley is the only practical staging spot (no-parking/tow-away signs; dumpster pad). Overhead power and service lines run right along the rear eave (IMG_5690). Plan the kettle, hoist, and ladder positions away from the lines; FPL may need to sleeve them.
+- **Historic district:** the front façade is 1930s–40s Art Deco style (stucco speed lines). Very likely in a Miami Beach historic district (Flamingo Park?) — confirm before permitting. The roof is hidden behind the parapets, so impact should be minor, but the permit may still route through Historic Preservation.
 - These photos do not give dimensions. Roof area, parapet LF, and edge LF still need measurements.
 - [ ] Takeoff run and saved under `takeoffs/` before pricing
 
