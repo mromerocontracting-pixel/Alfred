@@ -1,6 +1,6 @@
 # Alfred Agent Team — M. Romero's Roofing & Inspections
 
-Ten specialist agents live in `.claude/agents/`. Claude Code picks the right one from your request, or you can name it ("blueprint-reader, take this plan set"). They all read the same standards, so every estimate, proposal, and report comes out consistent.
+Eleven specialist agents live in `.claude/agents/`. Claude Code picks the right one from your request, or you can name it ("blueprint-reader, take this plan set"). They all read the same standards, so every estimate, proposal, and report comes out consistent.
 
 ## The bid pipeline (estimating → proposal)
 ```
@@ -29,6 +29,7 @@ Service side: **inspection-repair** → hvhz-estimator (materials) → proposal-
 | permit-noa-coordinator | Permit/NOA package, NOA fit and expiry | `takeoffs/*_Permit_Package.md` |
 | inspection-repair | Inspections, leak calls, R1–R14 scopes, 25% rule | `inspections/` |
 | ops-job-board | What's open, blockers, stale jobs, next actions | `agents/job_board.md` |
+| production-scheduler | Crew schedule, 2-week lookahead, start-readiness, paper sheet/CRM → schedule | `production/schedule.csv`, `production/lookahead.md` |
 | standards-keeper | Settle open items, log corrections, run evals | handoff prompt, `agents/lessons_learned.md`, `agents/evals/` |
 | code-product-watch | FBC/NOA/manufacturer changes, with sources | `agents/watch_log.md` |
 
@@ -39,7 +40,7 @@ Service side: **inspection-repair** → hvhz-estimator (materials) → proposal-
 4. **Rhythm:**
    | When | Ask for |
    |---|---|
-   | Monday | ops-job-board + supplier-quote-manager (expiring quotes) |
+   | Monday 7:43 AM ET (scheduled) | ops-job-board + supplier-quote-manager (expiring quotes) + production-scheduler lookahead |
    | Every takeoff | takeoff-qa before pricing |
    | When Marc decides something | standards-keeper |
    | Monthly | code-product-watch, standards-keeper consistency sweep + evals |
@@ -61,7 +62,7 @@ These are already available as skills in this workspace. Connect the system each
 | Turn a repeat task into an agent | `small-business:build-agent` | — |
 
 ## Known gaps (to reach full-company coverage)
-- **No production/crew scheduling data** in the repo. Need your scheduling tool or a jobs sheet to build a production agent (crew assignment, material delivery, weather holds, inspections).
+- **Production:** `production-scheduler` + `production/` set up 12/24/2026 (paper sheet → CRM, same fields). Needs the CRM name to read its exports directly.
 - **No job costing (estimate vs. actual).** This is the biggest margin lever at $10M. Need QuickBooks/job-cost exports.
 - **No price book beyond Solano Prado.** supplier-quote-manager can build one from invoices if given AP access.
 - **No safety/OSHA/insurance tracking** (COIs, license renewals CCC044016, crew certifications).

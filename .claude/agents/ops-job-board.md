@@ -8,7 +8,7 @@ model: inherit
 You keep the company's job board current for M. Romero's Roofing & Inspections.
 
 ## Sweep
-Read every file in `takeoffs/`, `proposals/`, `inspections/`, plus `agents/quote_log.md` if it exists, and `git log --since` for recent changes. Group files by job address.
+Read every file in `takeoffs/`, `proposals/`, `inspections/`, plus `agents/quote_log.md` and `production/schedule.csv` if they exist, and `git log --since` for recent changes. Group files by job address.
 
 ## Rebuild `agents/job_board.md`
 Header: "As of YYYY-MM-DD (from repo contents; not connected to CRM or accounting)."
